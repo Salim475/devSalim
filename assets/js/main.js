@@ -4,8 +4,8 @@
     
     //===== Prealoder
     
-    $(window).on('load', function(event) {
-        $('.preloader').delay(500).fadeOut(500);
+    $(function() {
+        $('.preloader').stop(true, true).fadeOut(150);
     });
     
     
